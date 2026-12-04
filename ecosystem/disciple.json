@@ -1,0 +1,33 @@
+{
+  "name": "DISCIPLE",
+  "description": "Multiplayer memecoins and 1v1 Trading Duels",
+  "url": "https://www.disciple.vip",
+  "twitter": "@disciplevip",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/disciple_logo.png",
+  "categories": [
+    "Apps",
+    "Terminal"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 769803,
+  "status": "Live",
+  "createdAt": "2026-12-04",
+  "official": false,
+  "builderDiscords": [
+    "makerlee"
+  ],
+  "longDescription": "Trading is the biggest game in the world.\n\nDisciple is a brand new way to trade perps, in a gamified and visually unique way. Instead of staring at a chart, it’s a battle in space. The rocket climbs or falls based on your pnl, with real trades on Lighter.\n\n1v1 trading duel is a one-minute live faceoff with a real player. Whoever makes the most PNL, wins. Match-ups are based on “budget”, so new and experienced traders & gamers can play.\n\nDisciple runs on Lighter with sub 500ms execution and no additional trading fees. The goal is to present an alternative trading interface for mainstream users to onboard them into crypto and defi.\n\nDisciple Rockets are real coins on Robinhood Chain, paired with established tokens in a gamified trading terminal.",
+  "demoUrl": "https://www.disciple.vip/turbo",
+  "team": [
+    {
+      "name": "Maker Lee",
+      "role": "Founder",
+      "avatar": "",
+      "twitter": "@0xmakerlee"
+    }
+  ]
+}

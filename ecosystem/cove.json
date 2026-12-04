@@ -5,7 +5,7 @@
   "twitter": "https://x.com/covetrade",
   "discord": "",
   "telegram": "@cove_trading_bot",
-  "logo": "/logos/cove_logo.webp",
+  "logo": "/logos/cove_logo_897qz8.png",
   "categories": [
     "Apps",
     "Agents"
@@ -20,6 +20,6 @@
   "builderDiscords": [
     "77slice"
   ],
-  "longDescription": "Cove is a Telegram-native trading platform bringing Lighter perpetual futures directly into Telegram.\n\nWe’re integrating Lighter so traders can open and manage perpetual positions through Cove’s bot, without leaving the app where they follow markets and connect with their communities.\n\nBuilt for active crypto traders, the integration brings spot and perpetual trading into one familiar workflow. For Lighter, Cove provides a distribution channel through our existing traders, affiliates and Telegram communities—making its perpetual markets accessible to users who prefer trading through a bot.",
+  "longDescription": "Lighter perps are live in Cove. Go long or short on crypto, stocks, ETFs, gold, and silver directly in Telegram. Cove routes perp orders to Lighter on Robinhood Chain.\n\nTap Perps or type /perps in Cove to browse markets, or send a ticker to find a market. Fund your Perps balance with USDC from your Cove wallet. Choose your side, size, and leverage, then review the collateral and estimated liquidation price before confirming a market order.\n\nUse size presets for repeat trades, place limit entries, and set take-profit and stop-loss orders. Track PnL, manage open orders, and close part or all of a position from the same chat.\n\nCove also supports multichain onchain trading from one USDC balance, with automated orders and multi-wallet management.",
   "demoUrl": "https://t.me/cove_trading_bot"
 }

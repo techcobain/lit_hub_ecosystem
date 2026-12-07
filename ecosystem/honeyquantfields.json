@@ -1,0 +1,25 @@
+{
+  "name": "HoneyQuantFields",
+  "description": "Production and research middleware for traders",
+  "url": "https://www.honeyquantfields.com/",
+  "twitter": "@HQFTerminal",
+  "discord": "https://discord.com/invite/mD8VCHeSa",
+  "telegram": "https://t.me/honeyquantfields",
+  "logo": "/logos/honeyquantfields_logo.png",
+  "categories": [
+    "Terminal",
+    "Apps",
+    "Agents"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-07",
+  "official": false,
+  "builderDiscords": [
+    "honeyboi007"
+  ],
+  "longDescription": "Users can chart with over 550 indicators, create their own custom indicators using AI, backtest their strategies, and execute orders directly from the platform. Our own internal trading desk is also coming soon.",
+  "demoUrl": "https://apps.microsoft.com/store/detail/9P2R8V8N0WC6?cid=DevShareMCLPCS"
+}

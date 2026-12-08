@@ -1,0 +1,20 @@
+{
+  "name": "DexSnipe",
+  "description": "Live perp DEX ranking with robust volume and funding-rate arbitrage across Lighter and 50+ venues.",
+  "url": "https://dexsnipe.xyz",
+  "twitter": "@circusfiance",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/dexsnipe_logo.png",
+  "categories": [
+    "Data"
+  ],
+  "instances": [
+    "Lighter Core",
+    "Lighter Robinhood"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-07",
+  "official": false,
+  "longDescription": "DexSnipe is a free, live dashboard for perp DEX traders that covers Lighter and Lighter's Robinhood markets alongside 35+ other perp DEXes.\n\n- **Ranking**: Lighter's 24h volume, open interest and daily history next to Hyperliquid, Aster, edgeX, GRVT and others, plus robust volume: the part of each DEX's volume its open interest can back, with weekdays and weekends measured apart.\n- **Funding arbitrage**: pairs with a Lighter leg against 50+ DEXes and CEXes (long where funding is low, short where it is high), ranked by expected APR after fees and slippage for your order size, from the funding actually paid over the last 7 days.\n- **Funding rates** of every Lighter market compared with every other venue, and perp DEX points programs.\n\nEvery number is read directly from each exchange's public API every 10 seconds. No account, no wallet connection. Method: https://dexsnipe.xyz/methodology"
+}

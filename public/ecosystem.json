@@ -2337,7 +2337,7 @@
     {
       "slug": "onagi",
       "name": "Onagi",
-      "description": "Trading app with an AI agent on the web, Android and Telegram: Lighter perps, tokens and prediction markets.",
+      "description": "Trade Lighter perps and tokens on web, Android or Telegram. Tell the agent your order with a stop and take-profit.",
       "url": "https://onagi.si",
       "twitter": "@tryonagi",
       "discord": "",
@@ -2358,8 +2358,8 @@
       "builderDiscords": [
         "cihan0979"
       ],
-      "longDescription": "Onagi is a trading app with an AI agent, on the web, in the Android app and in Telegram (@OnagiAgentBot). Tokens on Robinhood Chain, Solana and Elysium, perps and prediction markets live in one account, and perps run on Lighter Robinhood.\n\n### Traction\n\nLaunched on October 22, 2026. Numbers as of December 7, 2026:\n\n- **Lighter Robinhood:** $4.12M perps volume in the last 30 days through our integrator account 22388 (Lighter partner stats).\n- **Users:** 416 signed up.\n- **All products:** $5.14M total volume since launch.\n\n### Perps on Lighter\n\n- Go long or short on Lighter Robinhood markets in an account opened in your own wallet's name. Orders are routed through Onagi's integrator account (22388).\n- Trade yourself, or tell the agent what you want, for example \"long ETH 5x with $50\". It prepares the order and shows it as a card, and nothing happens until you confirm.\n- Open positions show size, leverage, margin, entry price and liquidation price, on web and mobile.\n- Onagi's share is 0.03% per order, on top of Lighter's own fee.\n\n### Who it's for\n\nTraders who want new tokens, perps and prediction markets in one app, and who like trading by chatting with an agent. The agent reads charts, explains tokens and sets price alerts in 22 languages.\n\n### Why it's useful\n\n- **Self-custodial:** sign-in creates an embedded wallet. Onagi never holds user funds and has only a limited trading permission that you can revoke.\n- **No ETH needed for gas:** Onagi covers gas and collects it in USDG.\n- **Social:** a feed of trades and posts, public profiles and a leaderboard, so you can see what other traders are doing.\n- **More than perps:** tokens on Robinhood Chain (Pons, Uniswap), Solana and Elysium, plus prediction markets sourced from Polymarket.\n\n### Links\n\n- App: https://app.onagi.si\n- Docs: https://onagi.si/docs\n- X: https://x.com/tryonagi\n- Telegram agent: https://t.me/OnagiAgentBot",
-      "demoUrl": "https://app.onagi.si"
+      "longDescription": "Onagi is a trading app with an AI agent, on the web, in the Android app and in Telegram (@OnagiAgentBot). Tokens on Robinhood Chain, Solana and Elysium and perps on Lighter Robinhood live in one account.\n\n### Traction\n\nLaunched on October 22, 2026. Numbers as of December 7, 2026:\n\n- **Lighter Robinhood:** $4.12M perps volume in the last 30 days through our integrator account 22388 (Lighter partner stats).\n- **Users:** 416 signed up.\n- **All products:** $5.14M total volume since launch.\n\n### Perps on Lighter\n\n- Go long or short on Lighter Robinhood markets in an account opened in your own wallet's name. Orders are routed through Onagi's integrator account (22388).\n- Trade yourself, or tell the agent what you want, for example \"long ETH 5x with $50\". It prepares the order and shows it as a card, and nothing happens until you confirm.\n- Open positions show size, leverage, margin, entry price and liquidation price, on web and mobile.\n- Onagi's share is 0.03% per order, on top of Lighter's own fee.\n\n### Who it's for\n\nTraders who want new tokens and perps in one app, and who like trading by chatting with an agent. The agent reads charts, explains tokens and sets price alerts in 22 languages.\n\n### Why it's useful\n\n- **Self-custodial:** sign-in creates an embedded wallet. Onagi never holds user funds and has only a limited trading permission that you can revoke.\n- **No ETH needed for gas:** Onagi covers gas and collects it in USDG.\n- **Social:** a feed of trades and posts, public profiles and a leaderboard, so you can see what other traders are doing.\n- **More than perps:** tokens on Robinhood Chain (Pons, Uniswap), Solana and Elysium.\n\n### Links\n\n- App: https://app.onagi.si\n- Docs: https://onagi.si/docs\n- X: https://x.com/tryonagi\n- Telegram agent: https://t.me/OnagiAgentBot",
+      "demoUrl": "https://app.onagi.si/perps"
     },
     {
       "slug": "openmarket",
@@ -3569,5 +3569,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-07T12:07:30.122Z"
+  "generatedAt": "2026-12-08T19:48:33.834Z"
 }

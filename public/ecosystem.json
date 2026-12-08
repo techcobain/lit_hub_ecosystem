@@ -470,14 +470,15 @@
         "Lighter Robinhood"
       ],
       "robinhood_integrator_account_index": 56443,
-      "status": "Not Live",
+      "status": "Live",
       "createdAt": "2026-11-26",
       "official": false,
       "builderDiscords": [
         "77slice"
       ],
       "longDescription": "Lighter perps are live in Cove. Go long or short on crypto, stocks, ETFs, gold, and silver directly in Telegram. Cove routes perp orders to Lighter on Robinhood Chain.\n\nTap Perps or type /perps in Cove to browse markets, or send a ticker to find a market. Fund your Perps balance with USDC from your Cove wallet. Choose your side, size, and leverage, then review the collateral and estimated liquidation price before confirming a market order.\n\nUse size presets for repeat trades, place limit entries, and set take-profit and stop-loss orders. Track PnL, manage open orders, and close part or all of a position from the same chat.\n\nCove also supports multichain onchain trading from one USDC balance, with automated orders and multi-wallet management.",
-      "demoUrl": "https://t.me/cove_trading_bot"
+      "demoUrl": "https://t.me/cove_trading_bot",
+      "demoImage": "https://raw.githubusercontent.com/techcobain/lit_hub_ecosystem/main/public/previews/cove-perps-demo.png"
     },
     {
       "slug": "cpu-capital-processing-units",
@@ -3590,5 +3591,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-08T19:50:50.327Z"
+  "generatedAt": "2026-12-08T22:08:31.907Z"
 }

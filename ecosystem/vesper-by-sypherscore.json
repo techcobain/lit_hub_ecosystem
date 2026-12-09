@@ -1,0 +1,22 @@
+{
+  "name": "Vesper by SypherScore",
+  "description": "Non-custodial delta-neutral & market-making bot for Lighter Robinhood (RISEx x Lighter LR, Arcus x Lighter) + analytics.",
+  "longDescription": "Vesper by SypherScore is a hosted, non-custodial perpetual trading bot and analytics platform (not related to Vesper Finance). On Lighter Robinhood Chain, Vesper runs coordinated delta-neutral pairs: Vesper LR (RISEx maker leg hedged on Lighter RH across 29 crypto, stock, index and commodity markets) and Arcus x Lighter RH, plus Perpl x Lighter on Lighter Core. Users trade from their own accounts with trade-only keys (no withdrawal access), real-time CPM tracking, round-end closure verification, and per-pair Stop controls. SypherScore also provides a free read-only Perp DEX Farming Checker for Lighter, Lighter RH, RISEx, and Hyperliquid.",
+  "url": "https://sypherscore.com/vesper/guide/risex-lighter",
+  "twitter": "https://x.com/Vesper_mm",
+  "discord": "https://discord.gg/2q74j5faJv",
+  "telegram": "https://t.me/sypherscore",
+  "logo": "/logos/vesper-by-sypherscore_logo.png",
+  "categories": [
+    "Bots",
+    "Apps",
+    "Data"
+  ],
+  "instances": [
+    "Lighter Robinhood",
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-09",
+  "official": false
+}

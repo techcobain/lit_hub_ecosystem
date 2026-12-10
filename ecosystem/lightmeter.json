@@ -1,0 +1,33 @@
+{
+  "name": "Lightmeter",
+  "description": "Fees, revenue and LIT buybacks on Lighter, across zkLighter and Robinhood Chain.",
+  "url": "https://lighter-lightmeter.xyz/",
+  "twitter": "@PDmytriiev",
+  "discord": "",
+  "telegram": "@petyadmitriev",
+  "logo": "/logos/lightmeter_logo.png",
+  "categories": [
+    "Data",
+    "Developers"
+  ],
+  "instances": [
+    "Lighter Core",
+    "Lighter Robinhood"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-10",
+  "official": false,
+  "builderDiscords": [
+    "petyadmitriev"
+  ],
+  "longDescription": "Lightmeter shows how Lighter is doing as a business: volume, open interest, TVL, fees and revenue across zkLighter and Robinhood Chain, plus every LIT buyback the treasury makes.\n\nYou can see how much revenue goes back into LIT, what the treasury paid on average, and watch today's buybacks come in live.\n\nBuilt for LIT holders, traders and anyone who wants Lighter's numbers in one place. Data comes straight from Lighter's public API.",
+  "demoUrl": "https://lighter-lightmeter.xyz/",
+  "team": [
+    {
+      "name": "Petro Dmytriiev",
+      "role": "Founder",
+      "avatar": "",
+      "twitter": "@PDmytriiev"
+    }
+  ]
+}

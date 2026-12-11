@@ -1746,6 +1746,41 @@
       "official": false
     },
     {
+      "slug": "lightfun",
+      "name": "LightFun",
+      "description": "Trading Terminal and Launchpad for Lighter Ecosystem (Core & EVM) ",
+      "url": "https://lightfun.trade/",
+      "twitter": "@LightFun_Trade",
+      "discord": "",
+      "telegram": "@LightFunChat",
+      "logo": "/logos/lightfun_logo.webp",
+      "categories": [
+        "Terminal",
+        "Apps",
+        "Bots"
+      ],
+      "instances": [
+        "Lighter Core"
+      ],
+      "integrator_account_index": 774404,
+      "status": "Live",
+      "createdAt": "2026-12-06",
+      "official": false,
+      "builderDiscords": [
+        "@eightyeightness"
+      ],
+      "longDescription": "LightFun is a trading terminal (lightfun.trade), Telegram bot (@LightFun_Bot), and token launchpad built for Lighter\n\nyou can trade all Lighter perp and spot markets on web or right in Telegram, with your balances and positions in one place. we don't charge any extra fees on Lighter Core trades\n\nthere's also a launchpad where creators can launch bonding-curve tokens tied directly to Lighter instead of standalone curves. \n1st mode is perp-backed tokens, where trading fees automatically fund live perp positions on Lighter Core and profits from those positions buy back and burn the token\n2st mode is spot-reward tokens, where fees regularly buy a Lighter spot asset and pay it out to holders\n\nfor Lighter, it brings retail traders in through Telegram and turns token launches into real perp and spot volume on Lighter Core, with token graduation and migration ready for Lighter EVM in 1 click",
+      "demoUrl": "https://lightfun.trade/trade/LIT",
+      "team": [
+        {
+          "name": "based",
+          "role": "Founder",
+          "avatar": "",
+          "twitter": "@eightyeightness"
+        }
+      ]
+    },
+    {
       "slug": "lighthouse-ylld",
       "name": "Lighthouse",
       "description": "Manage all digital assets in one system.",
@@ -3591,5 +3626,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-08T22:08:31.907Z"
+  "generatedAt": "2026-12-11T22:02:16.991Z"
 }

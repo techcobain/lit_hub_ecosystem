@@ -1,0 +1,22 @@
+{
+  "name": "Stablix",
+  "description": "Non-custodial delta-neutral funding rate arbitrage between Lighter, Hyperliquid and Pacifica",
+  "url": "https://stablix.app/",
+  "twitter": "",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/stablix_logo.png",
+  "categories": [
+    "Bots",
+    "Yield",
+    "Terminal"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 723891,
+  "status": "Live",
+  "createdAt": "2026-12-07",
+  "official": false,
+  "longDescription": "Stablix is a non-custodial platform that automates delta-neutral funding rate arbitrage on perpetual DEXs, with Lighter as one of its core venues alongside Hyperliquid and Pacifica.\n\nHow it works: when the funding rate for the same asset differs between two exchanges, Stablix opens a long on the venue where you get paid funding and a short on the other. Price exposure cancels out, so the position is market-neutral, and you capture the funding rate differential over time.\n\nNon-custodial by design: your funds stay in your own exchange accounts at all times. Stablix connects through your API keys and only places orders; it never holds or withdraws your capital.\n\nWhy Lighter: Lighter's zero-fee trading for retail and deep perp markets make it a strong leg for funding arbitrage, where execution costs directly eat into the spread.\n\nWho it's for: perps traders and DeFi users who want yield that doesn't depend on market direction, without manually monitoring funding rates across exchanges or handing over custody.\n\nYou can explore live funding opportunities on the public terminal at terminal.stablix.app/markets."
+}

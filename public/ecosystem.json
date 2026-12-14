@@ -2841,7 +2841,7 @@
       "twitter": "QuantsFi",
       "discord": "https://discord.com/invite/rsmXWq2dHv",
       "telegram": "",
-      "logo": "/logos/qv-nts_logo.png",
+      "logo": "/logos/qv-nts_logo_2fkz7t.jpg",
       "categories": [
         "Terminal",
         "Agents"
@@ -2855,7 +2855,9 @@
       "instances": [
         "Lighter Core"
       ],
-      "integrator_account_index": 734052
+      "integrator_account_index": 734052,
+      "longDescription": "Quants is the leading institutional-grade, pro-trading terminal for deploying quant strategies and trading agents across tokenized capital markets. \n\nBuild and deploy custom quant agents using any frontier LLM in our Agent Studio. Discover top community strategies from TradingView to add to your portfolio, or publish your own to earn revenue from trading fees whenever users back your strategy.\n\nAn agent-native trading terminal for perpetual markets.",
+      "demoUrl": "https://quants.fi/explore"
     },
     {
       "slug": "rabby",
@@ -3649,5 +3651,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-14T18:49:41.029Z"
+  "generatedAt": "2026-12-14T21:27:55.262Z"
 }

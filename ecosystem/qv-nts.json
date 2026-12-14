@@ -21,5 +21,6 @@
   ],
   "integrator_account_index": 734052,
   "longDescription": "Quants is the leading institutional-grade, pro-trading terminal for deploying quant strategies and trading agents across tokenized capital markets. \n\nBuild and deploy custom quant agents using any frontier LLM in our Agent Studio. Discover top community strategies from TradingView to add to your portfolio, or publish your own to earn revenue from trading fees whenever users back your strategy.\n\nAn agent-native trading terminal for perpetual markets.",
-  "demoUrl": "https://quants.fi/explore"
+  "demoUrl": "https://quants.fi/explore",
+  "demoImage": "https://raw.githubusercontent.com/techcobain/lit_hub_ecosystem/main/public/previews/quants-agents-2026-12-14.jpg"
 }

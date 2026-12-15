@@ -1,0 +1,23 @@
+{
+  "name": "Viky Markets",
+  "description": "Back your favorite traders : buy shares of their trading income. Trade their cards. On testnet.",
+  "url": "https://viky.me",
+  "twitter": "@viky_markets",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/viky-markets_logo.png",
+  "categories": [
+    "Apps"
+  ],
+  "instances": [
+    "Lighter Robinhood"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-13",
+  "official": false,
+  "builderDiscords": [
+    "red.gang"
+  ],
+  "longDescription": "Viky Markets lets a trader sell shares of their future trading income to backers. Backers own a share of what the trader earns\n.\n**For Lighter traders.** Link the wallet that owns your Lighter account on Robinhood Chain. Put your edition 0 card in the marketplace.\n**For backers.** Pick a trader by their card, buy shares, and receive your share of their closed gains each period, credited on chain.\n**Who is admitted today.** One Lighter account per wallet, under 3,000 trades, perps only: no spot, pools or staking. A liquidation counts as a loss.\n**Today.** Shares are bought with test dollars; the records are real trading. ",
+  "demoUrl": "https://viky.me"
+}

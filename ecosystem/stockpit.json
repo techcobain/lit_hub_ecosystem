@@ -1,0 +1,23 @@
+{
+  "name": "Stockpit",
+  "description": "AI agent that trades stock perps on Lighter Robinhood by your rule. Free, and only you can withdraw.",
+  "url": "https://stockpit.pro",
+  "twitter": "@stockpithq",
+  "discord": "",
+  "telegram": "t.me/stockpitai_bot",
+  "logo": "/logos/stockpit_logo.jpg",
+  "categories": [
+    "Agents",
+    "Bots",
+    "Data"
+  ],
+  "instances": [
+    "Lighter Robinhood"
+  ],
+  "robinhood_integrator_account_index": 56922,
+  "status": "Live",
+  "createdAt": "2026-12-15",
+  "official": false,
+  "longDescription": "Stockpit is an AI agent that trades stock perps on Lighter Robinhood (NVDA, TSLA, SPY and the rest of the 47 markets) by a rule you write in plain words.\n\nTwo modes:\n- Ask first: the agent proposes each order and you approve it.\n- Run on its own: the agent places orders inside your rule, with your stop loss and take profit.\nBefore you start, test your rule on the last 30 days of real Lighter prices and funding.\n\nYour funds stay in your own Lighter account. The agent uses a Lighter API key that can trade but cannot withdraw, so only you can withdraw.\n\nStockpit is free: no fee on any trade. Telegram bot @stockpitai_bot sends status, receipts and funding alerts. Code is open source on GitHub.",
+  "demoUrl": "https://stockpit.pro/app"
+}

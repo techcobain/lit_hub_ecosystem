@@ -1,0 +1,26 @@
+{
+  "name": "Spread Radar",
+  "description": "Spread Radar is a cockpit for delta-neutral hedges between Lighter and other perp venues.",
+  "url": "https://spread-radar.win",
+  "twitter": "",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/spread-radar_logo.png",
+  "categories": [
+    "Data",
+    "Apps",
+    "Terminal"
+  ],
+  "instances": [
+    "Lighter Core",
+    "Lighter Robinhood"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-01",
+  "official": false,
+  "builderDiscords": [
+    "16mut"
+  ],
+  "longDescription": "Spread Radar is a cockpit for hedged trading between Lighter and 8 other perp venues.\n\nEvery 5 seconds it ranks each pair's entry spread against that pair's own last 72 hours, so you see the spreads that are rare right now, not just the positive ones.\n\n- **Pairs**: where to open and what a point costs at that entry\n- **Positions**: both legs valued as a close, with funding, targets and distance to liquidation\n- **Points**: your whole result divided by your points, so you see your real cost per point\n- **Alerts**: rare entries, hedges at target and legs at risk, on your phone\n\nRead-only API keys only. No need to connect a wallet.",
+  "demoUrl": "https://spread-radar.win"
+}

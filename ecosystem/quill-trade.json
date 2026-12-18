@@ -1,0 +1,22 @@
+{
+  "name": "Quill Trade",
+  "description": "Quill Trade enables seamless spot and perpetual futures trading on Lighter directly through X (Twitter), turning social ",
+  "url": "https://quill.solutions/",
+  "twitter": "@quill_trade_bot",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/quill-trade_logo.png",
+  "categories": [
+    "Bots",
+    "Terminal"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 768104,
+  "status": "Not Live",
+  "createdAt": "2026-12-16",
+  "official": false,
+  "longDescription": "Quill Trade is a social trading platform built on Lighter, designed to bridge the gap between social media and decentralized trading.\n\nBy connecting their existing Lighter accounts, users can execute spot and perpetual futures trades directly through X (Twitter) using simple trading commands, without leaving the social platform.\n\nOur mission is to make trading more accessible, intuitive, and socially connected while expanding Lighter's ecosystem, attracting new users, and generating additional organic trading volume.\n\nQuill Trade operates as a non-custodial trading interface, leveraging Lighter's existing trading infrastructure without holding customer funds.\n\nOur long-term vision is to become a leading social trading platform and a valuable ecosystem partner, unlocking new trading experiences and establishing social media as a powerful distribution channel for Lighter.\n\n**The Market Is One Tweet Away.**",
+  "demoUrl": "https://app.quill.solutions/"
+}

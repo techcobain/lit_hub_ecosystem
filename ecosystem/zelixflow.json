@@ -1,0 +1,20 @@
+{
+  "name": "ZelixFlow",
+  "description": "Order flow trading bot for Lighter: footprint, delta and CVD at VWAP/POC levels. Watch it trade live.",
+  "url": "https://zelixflow.app/en/?r=lighter",
+  "twitter": "",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/zelixflow_logo.png",
+  "categories": [
+    "Bots"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-12",
+  "official": false,
+  "longDescription": "ZelixFlow is an automated order flow trading bot for Lighter perpetuals. It reads every candle's footprint, delta and CVD and only enters when price touches a key session level (VWAP and its bands, POC, VAH, VAL or the previous session's levels) and the footprint confirms the reversal with at least two patterns (absorption, stacked imbalances, delta divergence, exhaustion or CVD). Every trade has a structural stop, a 2:1 target, break-even and partials.\n\nThe bot runs 24/7 on our servers and trades in your own Lighter account through a revocable API key: your funds never leave it. You can watch the BTC bot trade live on the home page and try it free for 7 days in simulation mode with just an email, no card. Available in English and Spanish.\n\nEducational tool, not financial advice. Trading leveraged perpetuals carries a high risk of loss.",
+  "demoUrl": "https://zelixflow.app/en/#directo"
+}

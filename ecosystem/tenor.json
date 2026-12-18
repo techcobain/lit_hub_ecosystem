@@ -1,0 +1,21 @@
+{
+  "name": "TENOR",
+  "description": "Options on stocks, BTC and ETH, priced on Robinhood Chain and hedged with Lighter perps.",
+  "url": "https://tenormarkets.xyz",
+  "twitter": "@Tenor_markets",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/tenor_logo.png",
+  "categories": [
+    "Apps",
+    "Terminal"
+  ],
+  "instances": [
+    "Lighter Robinhood"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-15",
+  "official": false,
+  "longDescription": " What Tenor does\n\nTenor lets you buy call and put options on 11 markets: BTC, ETH, SPY, QQQ, NVDA, TSLA, AAPL, MSFT, META, AMZN and GOOGL. Pick a side, a strike, a budget from $10 and a term from 1 to 30 days, and open it from your wallet on Robinhood Chain, paying in USDG or ETH.\n\n## How it uses Lighter\n\nThere is no seller on the other side of a Tenor option. A contract on Robinhood Chain prices it with Black-Scholes, using volatility measured from hourly Chainlink prices. The option is then built from a perp position on Lighter Robinhood, in a Lighter account of its own that the contract owns.\n\nThe position is kept at the option's delta: it grows as the price moves your way and shrinks as it moves against you. That is what turns a perp into an option. When the option ends, at its date, at your profit target or when you close it, the position is closed on Lighter and what is left comes back to you.\n\n Who it is for\n\nTraders who want the shape of an option: a known budget at risk, a date, and no liquidation along the way while the budget lasts. Because Lighter trades stock perps around the clock, open options on stocks keep their hedge when US markets are closed.\n\n Extras\n\n- Hard Floor: for 2% of the budget, a USDG reserve pays back what a sudden price jump takes past your budget.\n- Opening fees (0.05% of the option's size) buy $TENOR: half is burned, half goes to stakers.\n\nDocs: https://tenormarkets.xyz/docs",
+  "demoUrl": "https://tenormarkets.xyz/terminal"
+}

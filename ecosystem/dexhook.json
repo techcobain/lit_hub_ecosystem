@@ -1,0 +1,19 @@
+{
+  "name": "DEXHook",
+  "description": "Automate Lighter perp trades with alerts from TradingView strategies and indicators.",
+  "url": "https://dexhook.com/",
+  "twitter": "\t@dexhook_",
+  "discord": "",
+  "telegram": "https://t.me/DEXHook",
+  "logo": "/logos/dexhook_logo.png",
+  "categories": [
+    "Bots"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-19",
+  "official": false,
+  "longDescription": "DEXHook turns TradingView strategy and indicator alerts into orders on Lighter perps. Traders set their own position sizing, stop-loss and take-profit rules for each bot. The first beta is free, and access details are shared in the DEXHook Telegram channel."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TrueHold",
+  "description": "Portfolio tracker that reads a Lighter account by wallet address, next to other perp DEXs, exchanges, wallets and DeFi.",
+  "url": "https://www.truehold.xyz/track/lighter",
+  "twitter": "https://x.com/trueholdxyz",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/truehold_logo.png",
+  "categories": [
+    "Data"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-10-01",
+  "official": false,
+  "longDescription": "TrueHold is a portfolio tracker for people who hold crypto in several places. It combines wallets, exchange accounts, DeFi positions, staking, perpetual futures and prediction-market positions in one view, with P&L and an AI agent that answers questions about the user's own portfolio.\n\nOn Lighter: paste a wallet address to see open positions, P&L, pool shares and staking. Funding history and open orders come through an optional read-only token, which cannot trade or withdraw and can be revoked on Lighter at any time. The Lighter book sits next to Hyperliquid, other perp DEXs, CEX futures and spot holdings, so total exposure is in one place.\n\nSign-up is open at app.truehold.xyz. TrueHold never asks for a seed phrase and never holds client funds.",
+  "demoUrl": "https://app.truehold.xyz/"
+}

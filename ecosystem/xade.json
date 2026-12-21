@@ -1,0 +1,29 @@
+{
+  "name": "Xade",
+  "description": "Copy the best traders and run automated trading bots on Lighter from a wallet only you control.",
+  "url": "https://www.xade.xyz",
+  "twitter": "@xade_xyz",
+  "discord": "https://discord.gg/SgCkx6hJrT",
+  "telegram": "https://t.me/+ni5pzYN2LF9hYmVl",
+  "logo": "/logos/xade_logo.png",
+  "categories": [
+    "Copytrade",
+    "Bots",
+    "Apps"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": [
+    765241,
+    767665
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-21",
+  "official": false,
+  "builderDiscords": [
+    "harshalxadefinance"
+  ],
+  "longDescription": "Xade lets traders copy top performers on Lighter and Hyperliquid at their own size from a self-custodial wallet, alongside automated trading bots (bots.xade.xyz) including Moon Bot, Alpha Trading Bot, and Flywheel. Orders on Lighter route through Xade's integrator accounts (765241 and 767665, referral code XADE).",
+  "demoUrl": "https://bots.xade.xyz"
+}

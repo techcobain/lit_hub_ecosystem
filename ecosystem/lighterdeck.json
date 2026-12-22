@@ -1,0 +1,27 @@
+{
+  "name": "LighterDeck",
+  "description": "A trading terminal for Lighter perps with unique features for human and agentic trading",
+  "url": "https://lighterdeck.xyuz",
+  "twitter": "@lighterdeck",
+  "discord": "https://discord.gg/SYkYqfaFqd",
+  "telegram": "",
+  "logo": "/logos/lighterdeck_logo.png",
+  "categories": [
+    "Terminal",
+    "Agents",
+    "Apps"
+  ],
+  "instances": [
+    "Lighter Core",
+    "Lighter Robinhood"
+  ],
+  "integrator_account_index": 281474976411797,
+  "robinhood_integrator_account_index": 281474976707830,
+  "status": "Live",
+  "createdAt": "2026-12-22",
+  "official": false,
+  "builderDiscords": [
+    "telcontar"
+  ],
+  "longDescription": "## What it is\n\nLighterDeck is an open-source trading terminal for Lighter's perpetuals, on both Lighter Core and Lighter Robinhood. It puts charts, advanced orders, automations and an event calendar on one screen.\n\n## Who it's for\n\nActive traders who want more control over entries and exits, and anyone who wants to practise first: paper trading runs on Lighter's live prices, with no account needed.\n\n## What you can do\n\n- **Advanced orders:** TWAP, scale, Chase Limit, Iceberg, baskets, conditional orders and RFQ.\n- **Protect positions:** native SL/TP sent with the entry, trailing stops, breakeven and up to 5 take-profit levels.\n- **Trade from the chart:** up to four charts, with orders and alerts you can drag, your fills, entry and liquidation, indicators and drawing tools.\n- **Trade pairs:** spread charts with z-score bands, both legs sent in one click, and SL/TP on the ratio.\n- **Follow the events that move each market:** macro data, energy reports, earnings, option expiries and exchange hours. You can also set trades on macro releases.\n- **Review your results:** PnL curve, PnL calendar, funding and period stats.\n- **Connect AI agents:** a read-only MCP server gives Claude, ChatGPT and other clients market data and order previews. It can't place orders.\n\n## Your keys\n\nYour trading key stays in your browser, where orders are signed with Lighter's official signer and sent straight to Lighter. Automations that keep working with the page closed are optional: they use a second, dedicated key, stored encrypted on the server and deleted when you turn them off.\n\n## Cost\n\nFree on Standard accounts and for paper trading. Plus and Advanced accounts pay a 1 bp (0.01%) fee on filled orders, on top of Lighter's fees, only after approving it with a wallet signature.\n\n## Good to know\n\nThe code is MIT licensed, so you can also run your own copy. The interface is available in English, Italian, Chinese and Korean.\n\nLighterDeck is an independent project, not affiliated with Lighter. Leveraged trading is risky and you can lose all the capital you put in."
+}

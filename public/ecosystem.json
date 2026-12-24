@@ -574,6 +574,32 @@
       ]
     },
     {
+      "slug": "cro-trade",
+      "name": "cro.trade",
+      "description": "Mobile-first and desktop non-custodial trading terminal for perpetuals, spot, and charts.",
+      "url": "https://cro.trade",
+      "twitter": "@crotrade",
+      "discord": "https://discord.gg/RzsG9vn6uu",
+      "telegram": "t.me/cronusagent",
+      "logo": "/logos/cro-trade_logo.png",
+      "categories": [
+        "Apps",
+        "Terminal"
+      ],
+      "instances": [
+        "Lighter Core"
+      ],
+      "integrator_account_index": 777575,
+      "status": "Live",
+      "createdAt": "2026-12-24",
+      "official": false,
+      "builderDiscords": [
+        "kaancro"
+      ],
+      "longDescription": "cro.trade is a non-custodial trading terminal built for mobile (iOS, Android, and web) and desktop, bringing perpetuals, spot aggregation, cross-chain bridging, and real-time charting into a single interface.\n\nOn Lighter, cro.trade routes perpetuals orders through our integrator account while keeping full self-custody:\n\n- Device-signed trading keys: Trading keys are generated and signed locally on the user's device and never leave it.\n- Full order suite: Market and limit orders, TP/SL triggers, leverage adjustments, and margin controls with live orderbook and chart execution.\n- Real-time account tracking: Live positions, open orders, fills, funding rates, and PnL updates.\n- Seamless onboarding: Built-in wallet support alongside external wallets, with fast USDC deposits and withdrawals.\n\nWho it is for:\nTraders who want fast, CEX-grade mobile and desktop execution on Lighter without giving up self-custody.",
+      "demoUrl": "https://cro.trade/perps"
+    },
+    {
       "slug": "cryexc",
       "name": "Cryexc",
       "description": "Free orderflow terminal with footprint, heatmaps, DOM, TPO, CVD and execution on Lighter.",
@@ -3828,5 +3854,5 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-22T13:16:14.625Z"
+  "generatedAt": "2026-12-24T17:11:32.945Z"
 }

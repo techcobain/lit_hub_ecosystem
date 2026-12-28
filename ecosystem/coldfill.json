@@ -1,0 +1,24 @@
+{
+  "name": "coldfill",
+  "description": "A trading terminal for Lighter that helps you stick to your own rules on every trade.",
+  "url": "https://coldfill.xyz",
+  "twitter": "@coldfill_xyz",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/coldfill_logo.png",
+  "categories": [
+    "Terminal",
+    "Apps"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 281474976367038,
+  "status": "Live",
+  "createdAt": "2026-12-28",
+  "official": false,
+  "builderDiscords": [
+    "billytal"
+  ],
+  "longDescription": "coldfill is a trading terminal for perps on Lighter, built around one idea: you set your rules once, and coldfill sticks to them on every trade.\n\n**What it does**\n\nYou save your risk, stop-loss, take-profits and breakeven as a setup. For a trade you only pick the market, direction, timeframe and number of attempts. coldfill waits for your candle close or price level, calculates the position size from your stop, and sends the entry with stop-loss and take-profits.\n\nYou can also set limits for yourself: a maximum number of losing trades or entries per day, an equity floor, and locks that pause new entries or freeze your setups. You can tighten a limit at any time, but loosening it takes 24 hours. You can always exit.\n\n**Who it is for**\n\nDiscretionary traders who find their own trades but lose money to rushed sizing, moved stops and revenge trades. coldfill doesn't give signals. You decide whether a trade is worth taking.\n\n**What makes it useful on Lighter**\n\n- Your stop-loss and take-profits rest on Lighter, so they keep working if coldfill goes offline.\n- Your funds stay in your own Lighter account. You approve a restricted API key with your wallet and can disconnect it at any time.\n- coldfill keeps waiting for your entry when your laptop is closed. A Telegram bot reports what happens and lets you arm, close or lock from your phone.\n- Simple pricing: paper mode is free. Live trading costs 0.02% per fill on top of Lighter's fee and needs Lighter Plus.\n\nOpen to everyone: sign in with your wallet at app.coldfill.xyz and start in paper mode. No deposit, no time limit."
+}

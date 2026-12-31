@@ -1,0 +1,19 @@
+{
+  "name": "ArbSpread",
+  "description": "Compare Lighter funding rates with other exchanges and check the estimated spread for your trade size.",
+  "url": "https://arbspread.com/",
+  "twitter": "https://x.com/AutoVentureGr",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/arbspread_logo.png",
+  "categories": [
+    "Data"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "status": "Live",
+  "createdAt": "2026-12-31",
+  "official": false,
+  "longDescription": "Open the [Lighter funding rates table](https://arbspread.com/funding/exchanges/lighter) to see which side receives funding and when the next payment is due. Pick a market to compare rates across exchanges.\n\nFunding Arb shows the estimated next payment alongside the entry spread. In Futures, changing the amount per leg can change which exchanges rank first. The estimate uses order book depth on both sides and excludes fees."
+}

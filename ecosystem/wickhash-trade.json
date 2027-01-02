@@ -1,0 +1,23 @@
+{
+  "name": "WickHash Trade",
+  "description": "Let your own AI trade BTC, ETH and SOL on Lighter. Your keys stay on your device, inside limits you set.",
+  "url": "https://trade.hasheon.space",
+  "twitter": "@hasheon_space",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/wickhash-trade_logo.png",
+  "categories": [
+    "Agents",
+    "Terminal",
+    "Apps"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 789025,
+  "status": "Live",
+  "createdAt": "2026-12-29",
+  "official": false,
+  "longDescription": "WickHash Trade is a simple screen for BTC, ETH and SOL on Lighter: rise or fall, no borrowing, and a profit or a loss that Lighter closes by itself.\n\nConnect your own AI (Claude, ChatGPT or Grok). It is free with play money. With real money it costs $5 for 30 days: you set how much it may use and how much it may lose in a day, and your device checks and signs each order.\n\nOn Lighter, WickHash charges 0.03% of each order, and Lighter charges its own 0.01%. WickHash is new, and no outside firm has audited it. Trading can lose money. It is not available in every country, including the US, UK and Australia.",
+  "demoUrl": "https://trade.hasheon.space/guide/"
+}

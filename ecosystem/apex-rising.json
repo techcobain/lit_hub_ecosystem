@@ -1,0 +1,22 @@
+{
+  "name": "APEX Rising",
+  "description": "Multi-chain DeFi trading terminal for perpetuals, cross-chain swaps, auto-compounding vaults, lending, and predictions.",
+  "url": "https://apexrising.io",
+  "twitter": "https://x.com/ApexRisingio",
+  "discord": "",
+  "telegram": "https://t.me/apexrisingio",
+  "logo": "/logos/apex-rising_logo.svg",
+  "categories": [
+    "Terminal",
+    "Apps",
+    "Lending"
+  ],
+  "instances": [
+    "Lighter Core"
+  ],
+  "integrator_account_index": 777763,
+  "status": "Live",
+  "createdAt": "2026-12-25",
+  "official": false,
+  "longDescription": "APEX Rising (apexrising.io) is a self-custody multi-chain DeFi trading terminal offering perpetuals trading, cross-chain swaps across 19+ networks, V3 auto-compounding vaults, decentralized lending, and prediction markets in one unified platform."
+}

@@ -3032,6 +3032,28 @@
       "longDescription": "Rabby is a browser extension and mobile wallet for Ethereum and EVM chains, with pre-transaction risk checks and automatic network switching."
     },
     {
+      "slug": "raptor",
+      "name": "Raptor",
+      "description": "Independent iPhone app for trading Lighter perps. Review each order, then sign it on your phone.",
+      "url": "https://raptordex.xyz",
+      "twitter": "@Raptor_dex",
+      "discord": "",
+      "telegram": "",
+      "logo": "/logos/raptor_logo.png",
+      "categories": [
+        "Apps",
+        "Copytrade"
+      ],
+      "instances": [
+        "Lighter Core"
+      ],
+      "integrator_account_index": 281474976402351,
+      "status": "Live",
+      "createdAt": "2026-12-31",
+      "official": false,
+      "longDescription": "Raptor is an independent native iPhone app for trading perpetuals on Lighter. It is not made by Lighter.\n\nSee every market in one heatmap. Place market and limit orders with take-profit and stop-loss. Review each order, then sign it on your phone. Your trading key stays on the phone.\n\nFollow traders on the leaderboard, or copy one. Copy trading uses a separate trade-only key kept on Raptor's server. It can place trades but can't withdraw. A copied trade can still lose money.\n\nStart with a $10,000 demo on live prices. Requires iOS 17 or later. Invite requests open on raptordex.xyz on 6 Jan 2027."
+    },
+    {
       "slug": "ritmex-orderbook",
       "name": "RitMEX Orderbook",
       "description": "Real time order book comparison Lighter vs other trading platforms",
@@ -3907,5 +3929,5 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T18:23:09.761Z"
+  "generatedAt": "2027-01-02T18:27:41.217Z"
 }

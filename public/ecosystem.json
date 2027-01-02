@@ -2722,6 +2722,28 @@
       ]
     },
     {
+      "slug": "perpfarms",
+      "name": "PerpFarms",
+      "description": "Live funding rates and funding arbitrage after fees and slippage, on Lighter and 49 more exchanges.",
+      "url": "https://perpfarms.com",
+      "twitter": "@dealerdefi",
+      "discord": "",
+      "telegram": "",
+      "logo": "/logos/perpfarms_logo.png",
+      "categories": [
+        "Data"
+      ],
+      "instances": [
+        "Lighter Core",
+        "Lighter Robinhood"
+      ],
+      "status": "Live",
+      "createdAt": "2027-01-01",
+      "official": false,
+      "longDescription": "PerpFarms is a free, live scanner for funding rate arbitrage on 50 perpetual futures exchanges. Lighter Core and Lighter Robinhood are both covered.\n\nWhat it gives a Lighter trader:\n\n- A live Lighter page, perpfarms.com/dex/lighter: funding on every market, 24h volume, open interest and the cost of a $100K BTC round trip next to other exchanges.\n- Long/short pairs with Lighter, ranked by profit after taker fees, spread and slippage at your size, and checked against the funding each pair really paid over the last 24 hours and 7 days.\n- Price gaps between Lighter and other exchanges.\n- A page for every coin with its funding rate on every exchange that lists it.\n\nPerpFarms only reads public data, so there is no wallet to connect. AI assistants can query the same data through its MCP server, perpfarms.com/mcp. The scanner is free; a paid plan adds the full spot-perp arbitrage list and Telegram signals.",
+      "demoUrl": "https://perpfarms.com/dex/lighter"
+    },
+    {
       "slug": "perppilot",
       "name": "PerpPilot",
       "description": "Institutional DeFi strategies, automated in your wallet.",
@@ -3929,5 +3951,5 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T18:27:41.217Z"
+  "generatedAt": "2027-01-02T18:56:16.113Z"
 }

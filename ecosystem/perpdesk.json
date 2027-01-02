@@ -1,0 +1,28 @@
+{
+  "name": "PerpDesk",
+  "description": "Hedge bots for Lighter Robinhood vs Core and other venues, plus a full terminal: scanner, trading, portfolio, research.",
+  "url": "https://perpdesk.trade",
+  "twitter": "@PerpDesk_",
+  "discord": "",
+  "telegram": "",
+  "logo": "/logos/perpdesk_logo.png",
+  "categories": [
+    "Bots",
+    "Terminal",
+    "Data"
+  ],
+  "instances": [
+    "Lighter Robinhood",
+    "Lighter Core"
+  ],
+  "integrator_account_index": 738740,
+  "robinhood_integrator_account_index": 19438,
+  "status": "Live",
+  "createdAt": "2027-01-02",
+  "official": false,
+  "builderDiscords": [
+    "nani_only"
+  ],
+  "longDescription": "PerpDesk is a perp trading terminal with bots that hedge for you.\n\nThe Lighter bot goes long on Robinhood and short on Core, or the other way round, in the same size. It waits for a tight spread, picks the side Lighter is boosting, holds for about a day and closes when it's cheap to get out. You decide how much money it can use.\n\nIf you like to trade yourself, there's a mirror bot: open a trade on Lighter Robinhood and it takes the other side on Core. We also have bots for funding, volume and market making, on Lighter and other venues.\n\nOutside of bots, the scanner shows which funding spreads are still worth it after fees, and you can open both sides of a hedge from one ticket. Positions, balances and funding from all your accounts are on one screen.\n\nYour money stays in your own account on each venue, and the bots' trading keys can't withdraw. They do trade real money and can lose it, so start small.\n\nBots are invite-only for now. You can ask for an invite at https://bots.perpdesk.trade, and the guides are at https://docs.perpdesk.trade.",
+  "demoUrl": "https://perpdesk.trade/scanner"
+}
